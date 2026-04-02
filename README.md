@@ -7,7 +7,7 @@ Apasionado por el desarrollo de software y la creación de aplicaciones web mode
 
 ## 📚 Actualmente
 🎓 Último año de la Tecnicatura en Programación (UTN FRP)  
-💻 Cursando la certificación en **Desarrollo Web Fullstack** (UTN FRBA)  
+💻 Certificación en **Desarrollo Web Fullstack** (UTN FRBA)  
 
 ---
 
